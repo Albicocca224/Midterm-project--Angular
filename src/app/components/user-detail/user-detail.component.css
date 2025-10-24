@@ -1,0 +1,21 @@
+.user-detail {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  flex: 0.5;
+}
+
+.user-detail h3 {
+  color: #2b3a67;
+  margin-bottom: 1rem;
+}
+
+.user-detail ul {
+  list-style: none;
+  padding: 0;
+}
+
+.user-detail li {
+  margin-bottom: 0.5rem;
+}

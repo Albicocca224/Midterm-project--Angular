@@ -1,0 +1,21 @@
+<div class="app-container">
+  <app-header
+    (searchChange)="searchTerm$.next($event)"
+    [(username)]="dummyUsername"
+    (toggleList)="disableList = !$event">
+  </app-header>
+
+  <main>
+    <h2 class="welcome">{{ dummyUsername ? 'Welcome, ' + dummyUsername + '!' : 'TeamHub Directory' }}</h2>
+
+    <div class="content">
+      <app-user-list
+        [disabled]="disableList"
+        [searchTerm$]="searchTerm$"
+        (userSelected)="onUserSelected($event)">
+      </app-user-list>
+
+      <app-user-detail *ngIf="selectedUser" [user]="selectedUser"></app-user-detail>
+    </div>
+  </main>
+</div>

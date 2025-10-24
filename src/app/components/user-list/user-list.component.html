@@ -1,0 +1,15 @@
+<div class="user-list">
+  <div *ngIf="error" class="error">{{ error }}</div>
+  <div *ngIf="disabled" class="muted">List hidden by toggle.</div>
+
+  <div class="cards" *ngIf="!disabled">
+    <div class="user-card" *ngFor="let u of users">
+      <h3>{{ u.name }}</h3>
+      <p>@{{ u.username }}</p>
+      <p class="email">{{ u.email }}</p>
+      <button (click)="select(u)">View Details</button>
+    </div>
+  </div>
+
+  <p *ngIf="!users.length && !error">No team members found.</p>
+</div>

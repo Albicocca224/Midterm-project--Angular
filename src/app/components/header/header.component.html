@@ -1,0 +1,17 @@
+<header class="header">
+  <div class="logo">🌐 TeamHub</div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search employees..." (input)="onSearch($event)" />
+  </div>
+
+  <div class="user-controls">
+    <label>
+      Your name:
+      <input [(ngModel)]="username" (ngModelChange)="onUsernameChange($event)" placeholder="Type your name" />
+    </label>
+    <button (click)="toggleListVisibility()">
+      {{ listVisible ? 'Hide List' : 'Show List' }}
+    </button>
+  </div>
+</header>
